@@ -1,0 +1,6 @@
+calculator sc = new Calculator(10, 5);
+
+System.out.println("Sum: " + c.add());
+System.out.println("Subtract: " + c.subtract());
+System.out.println("Multiply: " + c.multiply());
+System.out.println("Divide: " + c.divide());
